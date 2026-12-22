@@ -1,0 +1,35 @@
+{
+  "name": "workbench-worker-dispatch",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Fire-and-return external worker dispatch, async callback mailbox, artifact watcher daemon, web-agent gateway, cross-BOT mailbox, and zero-token watchdog extracted from codex-task-deck.",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "workbench": "./dist/workbench-cli.mjs",
+    "workbench-dispatch-mcp": "./dist/workbench-dispatch-mcp.mjs",
+    "workbench-artifact-watcher": "./dist/artifact-watcher-daemon.mjs"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "watcher": "node dist/artifact-watcher-daemon.mjs",
+    "demo:relay": "node extras/examples/minimal-relay-demo.mjs",
+    "test": "vitest run",
+    "test:watchdog": "python3 -m unittest extras/watchdog/test_task_watchdog.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "ws": "8.21.3",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.3.0",
+    "@types/ws": "^8.18.1",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "4.1.11"
+  }
+}

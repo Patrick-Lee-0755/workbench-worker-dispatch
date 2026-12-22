@@ -1,0 +1,9 @@
+node_modules
+dist/
+*.log
+*.env
+!*.env.example
+state.json
+*.lock
+__pycache__/
+.DS_Store

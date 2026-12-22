@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "workbench-dispatch": {
+      "command": "node",
+      "args": ["/path/to/workbench-worker-dispatch/dist/workbench-dispatch-mcp.mjs"],
+      "env": {
+        "TASK_DECK_REMOTE_RELAY_URL": "wss://relay.example.com/ws",
+        "TASK_DECK_DISPATCH_INSTANCE_ID": "example-instance",
+        "TASK_DECK_REMOTE_BOT_TOKEN": "replace-with-your-bot-token",
+        "TASK_DECK_DISPATCH_ENABLE_MEMORY_WRITES": "0"
+      }
+    }
+  }
+}
